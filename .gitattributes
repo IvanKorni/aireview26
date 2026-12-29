@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.pdf binary
+edition/*.html -text linguist-generated=true
+layout/fonts.css linguist-generated=true
