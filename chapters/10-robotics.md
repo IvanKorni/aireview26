@@ -50,7 +50,7 @@
 
 #### Грузовые перевозки
 
-У [Aurora Innovation](<https://ir.aurora.tech/news-events/press-releases/detail/155/aurora-announces-third-quarter-2026-results>) более 20 тягачей в коммерческих рейсах проехали без водителя свыше 500 тыс. миль. В третьем квартале 2026 года компания получила 3 млн долларов выручки при операционном убытке 257 млн долларов. [Письмо акционерам за третий квартал](<https://ir.aurora.tech/_assets/_40d7b38b0f3dd3025670e510a0a20404/aurora/db/956/10062/shareholder_letter/26Q3_Shareholder_Letter.pdf#page=12>).
+В сентябре 2026 года тягачи [Aurora Innovation](<https://ir.aurora.tech/news-events/press-releases/detail/155/aurora-announces-third-quarter-2026-results>) преодолели отметку в 500 тыс. миль без водителя в коммерческих рейсах с начала перевозок. В октябре компания сообщила, что собрала не менее 20 беспилотных тягачей и постепенно вводит их в эксплуатацию. В третьем квартале 2026 года компания получила 3 млн долларов выручки при операционном убытке 257 млн долларов. [Письмо акционерам за третий квартал](<https://ir.aurora.tech/_assets/_40d7b38b0f3dd3025670e510a0a20404/aurora/db/956/10062/shareholder_letter/26Q3_Shareholder_Letter.pdf#page=12>).
 
 ## Карьеры, сельское хозяйство и стройка
 
@@ -58,7 +58,7 @@
 
 #### Карьеры и точное земледелие
 
-В карьерах маршрут самосвала известен заранее. [Komatsu](<https://www.komatsu.com/en-us/newsroom/2026/komatsu-becomes-first-oem-to-commission-1000-ultra-class-autonomous-haul-trucks>) сообщила о вводе тысячного автономного карьерного самосвала. При обработке полей камеры See &amp; Spray распознают сорняки и включают распылители только там, где они нужны. [John Deere](<https://www-cm-ue.deere.com/en-ie/our-company/news/25-years-precision-ag>) оценивает среднее снижение расхода химикатов в 59%. Это оценка производителя для его технологии.
+В карьерах маршрут самосвала известен заранее. [Komatsu](<https://www.komatsu.com/en-us/newsroom/2026/komatsu-becomes-first-oem-to-commission-1000-ultra-class-autonomous-haul-trucks>) сообщила о вводе тысячного автономного карьерного самосвала. При обработке полей камеры See &amp; Spray распознают сорняки и включают распылители только там, где они нужны. [John Deere](<https://www-cm-ue.deere.com/en-ie/our-company/news/25-years-precision-ag>) оценила расход гербицидов на полях кукурузы, сои и хлопчатника в США в 2024 году. По [данным производителя](<https://www.deere.ca/en-ca/john-deere-news/see-spray-59-percent-herbicide-savings>), при точечной обработке расход был в среднем на 59% меньше, чем при сплошной.
 
 #### Роботы на стройке
 
