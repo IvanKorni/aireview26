@@ -28,19 +28,21 @@ try {
       const title = article.querySelector('h2').textContent;
       const back = article.querySelector('header a').hash;
       starts[article.id] = count + 1;
+      const pages = [];
       while (blocks.length) {
         const sheet = document.createElement('section');
         sheet.className = 'extra sheet';
         if (count + 1 === starts[article.id]) sheet.id = article.id;
         sheet.innerHTML = `<div class="running"><a></a><span>ИИ в 2026 году</span></div>
           <div class="extrabody"></div><div class="foot"><a href="#toc">Содержание</a>
-          <a class="center">К обзору темы</a><span class="pageno"></span></div>`;
+          <a href="#words1">Словарь</a><a class="center">К обзору темы</a><span class="pageno"></span></div>`;
         sheet.querySelector('.running a').textContent = title;
         sheet.querySelector('.running a').href = back;
         sheet.querySelector('.center').href = back;
         sheet.querySelector('.pageno').textContent = ++count;
         appendix.append(sheet);
         const body = sheet.querySelector('.extrabody');
+        pages.push(body);
         while (blocks.length) {
           // Keep consecutive headings with the following paragraph or chart.
           let n = 1;
@@ -55,8 +57,44 @@ try {
           blocks.splice(0, n);
         }
       }
+      // Even out short chapter endings without changing the order, number of pages or TOC.
+      const used = body => body.lastElementChild.getBoundingClientRect().bottom - body.getBoundingClientRect().top;
+      for (let pass = 0; pass < pages.length; pass++) {
+        let changed = false;
+        for (let i = pages.length - 1; i > 0; i--) {
+          const left = pages[i - 1], right = pages[i];
+          while (left.children.length > 1 && used(left) > used(right)) {
+            const gap = used(left) - used(right);
+            const group = [left.lastElementChild];
+            while (group[0].previousElementSibling?.matches('h2,h3,h4,h5,h6')) {
+              group.unshift(group[0].previousElementSibling);
+            }
+            if (group.length === left.children.length) break;
+            right.prepend(...group);
+            if (right.scrollHeight > right.clientHeight || Math.abs(used(left) - used(right)) >= gap) {
+              left.append(...group);
+              break;
+            }
+            changed = true;
+          }
+        }
+        if (!changed) break;
+      }
+      if (pages.some(body => !body.children.length || body.scrollHeight > body.clientHeight)) {
+        throw Error('Проверьте разбивку главы «' + title + '»');
+      }
     }
 
+    const supplement = [...appendix.querySelectorAll('#agents, #agents ~ section')];
+    supplement.forEach((sheet, i) => {
+      if (i > 0) sheet.id = 'agents-' + (i + 1);
+      const link = sheet.querySelector('.foot a[href="#words1"]');
+      if (supplement.length > 1) {
+        const next = (i + 1) % supplement.length;
+        link.href = next ? '#agents-' + (next + 1) : '#agents';
+        link.textContent = 'Дополнение · с. ' + (starts.agents + next);
+      }
+    });
     for (const span of document.querySelectorAll('.target')) {
       if (!starts[span.dataset.to]) throw Error('Нет главы ' + span.dataset.to);
       span.textContent = starts[span.dataset.to];

@@ -34,7 +34,7 @@
 
 #### Сколько энергии уходит на запрос
 
-Для обычного текстового запроса [Google](<https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference>) приводит оценку 0,24 Вт·ч. У [OpenAI](<https://openai.com/index/how-much-water-and-electricity-does-ai-use/>) медиана составляет 0,33 Вт·ч, а среднее — 2,9 Вт·ч. На среднее сильнее влияют редкие сложные запросы.
+По оценке [Google](<https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference>) медианный расход на текстовый запрос в Gemini Apps составил 0,24 Вт·ч. В данных [OpenAI](<https://openai.com/index/how-much-water-and-electricity-does-ai-use/>) за июль 2026 года вместе учтены разные запросы ChatGPT и Codex, в том числе многошаговые. Медиана — 0,33 Вт·ч, среднее — 2,9 Вт·ч. Эти выборки нельзя напрямую сравнивать.
 
 В [расчётах Jegham и соавторов](<https://arxiv.org/pdf/2505.09598>) для систем 2025 года запрос с 10 тыс. токенов на входе и 1,5 тыс. на выходе требовал от 7,4 до 33,8 Вт·ч. Для DeepSeek-R1 в Azure оценка составила 7,41 Вт·ч, для o3 — 12,22, для DeepSeek-R1 на отдельном сервере — 29,08. Для GPT-5 в режиме интенсивных вычислений получили 33,8 Вт·ч.
 

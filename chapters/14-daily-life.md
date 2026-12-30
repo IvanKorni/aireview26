@@ -32,7 +32,7 @@
 
 По [оценке Ahrefs от 4 февраля 2026 года](<https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/>), доля переходов по первому результату на компьютерах была ниже на 58,0%. В [наблюдениях Pew в марте 2025 года](<https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/>) на обычные результаты переходили при 8% посещений страниц со сводкой и при 15% без неё. Пользователи задавали разные вопросы. Весь разрыв нельзя приписать сводке.
 
-В [тесте Tom’s Guide](<https://www.tomsguide.com/ai/i-tried-turning-metas-muse-ai-into-my-personal-shopper-only-3-of-7-prompts-actually-worked>) помощник Meta Muse справился с тремя из семи покупок. Некоторые компании не стали общаться с [бесплатным агентом Google Gemini](<https://www.zdnet.com/innovation/gemini-agent-free-google-ai-tool/>). Amazon заблокировала Meta Muse и обратилась в суд по поводу Perplexity Comet. Спор в отношении версии для iOS продолжался в рамках американского закона CFAA ([The Guardian](<https://www.theguardian.com/technology/2025/nov/18/amazon-vs-perplexity-the-ai-agent-war-has-arrived>)). По опросу ABA и Morning Consult в октябре 2026 года, 77% американцев возражали против передачи агенту права переводить деньги.
+В [тесте Tom’s Guide](<https://www.tomsguide.com/ai/i-tried-turning-metas-muse-ai-into-my-personal-shopper-only-3-of-7-prompts-actually-worked>) автор попробовал семь запросов для поиска выгодных предложений. В трёх случаях Meta Muse нашёл подходящие варианты. Тест не измерял число совершённых покупок. Некоторые компании не стали общаться с [бесплатным агентом Google Gemini](<https://www.zdnet.com/innovation/gemini-agent-free-google-ai-tool/>). Amazon заблокировала Meta Muse и обратилась в суд по поводу Perplexity Comet. Спор в отношении версии для iOS продолжался в рамках американского закона CFAA ([The Guardian](<https://www.theguardian.com/technology/2025/nov/18/amazon-vs-perplexity-the-ai-agent-war-has-arrived>)). По опросу ABA и Morning Consult в октябре 2026 года, 77% американцев возражали против передачи агенту права переводить деньги.
 
 ## Телефоны, компьютеры и носимые устройства
 
@@ -48,7 +48,7 @@
 
 #### Носимые устройства
 
-Устройство [Humane AI Pin](<https://www.tomshardware.com/peripherals/hp-buys-humane-ai-start-up-for-us-usd116-million-halts-sales-discontinues-ai-pin-support-offers-refunds>) утратило основные функции после продажи активов HP за 116 млн долларов. У [Rabbit R1](<https://9to5google.com/2024/09/26/rabbit-5000-people-use-the-r1-daily/>) осталось примерно 5 000 ежедневных пользователей (около 5%).
+Устройство [Humane AI Pin](<https://www.tomshardware.com/peripherals/hp-buys-humane-ai-start-up-for-us-usd116-million-halts-sales-discontinues-ai-pin-support-offers-refunds>) утратило основные функции после продажи активов HP за 116 млн долларов. В сентябре 2024 года [оценку аудитории Rabbit R1](<https://9to5google.com/2024/09/26/rabbit-5000-people-use-the-r1-daily/>) приводили как число пользователей за день. [Редакция Fast Company](<https://www.fastcompany.com/91196736/ai-hardware-is-in-its-flip-phone-phase>) уточнила, что около 5 000 человек пользовались устройством одновременно. По этому числу нельзя установить дневную аудиторию или долю вернувшихся покупателей.
 
 За первое полугодие 2026 года поставки очков без экрана с камерой и наушниками выросли на 212% к тому же периоду годом ранее. Доля Meta в этой категории составила около 84% ([Counterpoint](<https://counterpointresearch.com/en/reports/global-smart-glasses-ecosystem-and-market-trends-h1-2026-update>)). В более широкой категории устройств расширенной реальности её доля достигла 70,3% ([IDC](<https://www.idc.com/resource-center/blog/smart-glasses-growth-cools-to-35-as-meta-doubles-down-on-distribution/>)).
 
@@ -86,7 +86,7 @@
 
 #### Ошибки и доступность услуг
 
-В [полевом исследовании CHI 2026](<https://arxiv.org/abs/2602.13469>) программы для описания окружения незрячим пользователям ошибались в 22,2% случаев и отказывались отвечать в 10,8%. Цена ошибки особенно высока при распознавании лекарств и поиске пути. При машинном переводе жестовых языков высокий балл автоматического теста BLEU-4 тоже может расходиться с качеством перевода для человека ([исследование 2026 года](<https://arxiv.org/abs/2609.03734>)).
+В [полевом исследовании CHI 2026](<https://arxiv.org/abs/2602.13469>) 20 человек с нарушениями зрения две недели пользовались приложением VisionPal. Из 549 уточняющих вопросов на 122 оно ответило с ошибкой (22,2%). [Без ответа остался 81 вопрос](<https://arxiv.org/html/2602.13469v2>). В 59 случаях приложение отказалось отвечать (10,8% всех вопросов), четыре вопроса пропустило, ещё 18 раз произошёл технический сбой. Цена ошибки особенно высока при распознавании лекарств и поиске пути. При машинном переводе жестовых языков высокий балл автоматического теста BLEU-4 тоже может расходиться с качеством перевода для человека ([исследование 2026 года](<https://arxiv.org/abs/2609.03734>)).
 
 О закрытии [Envision AI](<https://www.letsenvision.com/blog/all-we-had-as-far-as-we-could>) объявили с 31 декабря 2026 года. Доля пользователей, которые переходили к оплате, составляла 1,5%. Google Project Relate прекратил приём новых пользователей.
 
